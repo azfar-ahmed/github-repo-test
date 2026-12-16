@@ -8,16 +8,26 @@ git add .    ---> add all the file together
 git commit -m "Message"
 git log
 git log --oneline
-git branch
-git switch 
-git diff       
-git restore filename
-git restore .  ---> back to all previous changes
-git restore --staged
-git diff    ---> different the changes 
-git diff --staged   ----> different the stage changes
+git diff    -------> Review the changes
+git restore filename   -----> Discard changes to specific file
+git restore .  ---> Discard all changes
+git restore --staged   ----> Discard changes to stage/add
+git diff    ---> differentiate/Review the changes 
+git diff --staged   ----> differentiate/Review the stage changes
 git diff HEAD~1 HEAD  ----> See changes between commits
-git commit --amend -m "Same message as last one"
+git commit --amend -m "Same message as last one"  ------> Same c
 git reset --soft HEAD~1  ----->Soft Reset (Keeps changing in staging)
 git reset HEAD~1    ---> Hard reset -Unstaged files(Discard all changes)
 git reset --hard HEAD~1 (Permanently deletes uncommitted work!)
+git rm filename
+git rm --cached filename
+git mv oldfile newfile
+git branch ---> View current branch
+git branch -a -----> View all branches including remote 
+git branch filename ----> create new branch
+git switch/checkout filename  -----> Switch between branches
+git switch -c filename   ------> Create and switch in one Command
+
+
+
+
