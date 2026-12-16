@@ -27,7 +27,9 @@ git branch -a -----> View all branches including remote
 git branch filename ----> create new branch
 git switch/checkout filename  -----> Switch between branches
 git switch -c filename   ------> Create and switch in one Command
-
+git branch -d filename ----> delete the branch
+git checkout --ours filename ---> keep current branch changes(ours)
+git checkout --theirs filename ---> keep incoming branch changes(theirs)
 
 
 
