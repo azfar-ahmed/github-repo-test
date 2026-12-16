@@ -10,14 +10,14 @@ git log
 git log --oneline
 git branch
 git switch 
-git diff
+git diff       
 git restore filename
 git restore .  ---> back to all previous changes
 git restore --staged
-git diff 
-git diff --staged
+git diff    ---> different the changes 
+git diff --staged   ----> different the stage changes
 git diff HEAD~1 HEAD  ----> See changes between commits
 git commit --amend -m "Same message as last one"
 git reset --soft HEAD~1  ----->Soft Reset (Keeps changing in staging)
-git reset HEAD~1    ---> Hard reset(Discard all changes)
+git reset HEAD~1    ---> Hard reset -Unstaged files(Discard all changes)
 git reset --hard HEAD~1 (Permanently deletes uncommitted work!)
