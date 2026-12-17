@@ -24,12 +24,25 @@ git rm --cached filename
 git mv oldfile newfile
 git branch ---> View current branch
 git branch -a -----> View all branches including remote 
+git branch -r ----> list remote branches
+git branch -d filename ----> delete the branch
 git branch filename ----> create new branch
 git switch/checkout filename  -----> Switch between branches
 git switch -c filename   ------> Create and switch in one Command
 git branch -d filename ----> delete the branch
 git checkout --ours filename ---> keep current branch changes(ours)
 git checkout --theirs filename ---> keep incoming branch changes(theirs)
+git remote -v ----> view Remotes 
+git remote add origin/(Anyname) https://github.com/azfar-ahmed/github-repo-test.git      ------> add remote repo
+git clone https://github.com/azfar-ahmed/github-repo-test.git
+git push -u origin main ----> first push (set upstream)
+git pull ---->  fetch + merge
+git pull origin branch-name ----> Pull specific branch
+git fetch ----> fetch without merging
+git fetch -all ---->fetch all remotes (download to your computer)
+git branch -r ----> list remote branches
+git push origin --delete branch-name ----> Delete remote branch
+
 
 
 
