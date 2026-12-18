@@ -43,6 +43,30 @@ git fetch -all ---->fetch all remotes (download to your computer)
 git branch -r ----> list remote branches
 git push origin --delete branch-name ----> Delete remote branch
 
+-------------------------------------------
+GIT STASH: Git stash temporarily saves your uncommitted changes so you can work on something else, then come back and re-apply them later.
+-------------------------------------------
+git stash
+git stash apply ---> Apply most recent stash
+git stash apply stash@{2}   -----> Apply specific Stash
+git stash pop -----> Apply and remove from stash list
+git stash list -----> list all the stash
+git stash drop -----> Remove most recent stash
+git stash drop stash@{1} ----> remove specific stash
+git stash clear ----> Clear all stashes
+git stash show ------> show files in latest stash
+git stash show -p -----> show deatailed diff
+git stash show -p stash@{1}  ----> show specific stash diff
+git stash branch new-branch ----> create new branch and apply stash
+git stash -p ------> interactive stash
+
+
+
+
+
+
+
+
 
 
 
